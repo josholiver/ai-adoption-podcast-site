@@ -4,8 +4,28 @@
     "handle": "@aiadoption-conversations",
     "channelId": "UCvhxwtr4EYjAI5Oct2zy4Kg"
   },
-  "updatedAt": "2026-12-16T01:59:52.882Z",
+  "updatedAt": "2026-12-16T16:49:38.951Z",
   "episodes": [
+    {
+      "videoId": "B4YAYaEXAv0",
+      "title": "Four types of people meet AI in any team.",
+      "description": "Maryrose Lyons of The AI Institute describes the dreamers and believers who adopt early, the soldiers who put their training into practice, and the cynics who need persuading. Her team specialises in converting cynics, a",
+      "publishedAt": "2026-12-16",
+      "guestName": "",
+      "guestRole": "",
+      "duration": "",
+      "season": null
+    },
+    {
+      "videoId": "ysqmDcFMfng",
+      "title": "The org chart has gained a second layer of AI agents",
+      "description": "Maryrose Lyons of The AI Institute explains the augmented org chart, in which each worker has AI agents carrying out a duplicated set of roles. Her conclusion is that every worker, at any level, becomes a manager of agen",
+      "publishedAt": "2026-12-16",
+      "guestName": "",
+      "guestRole": "",
+      "duration": "",
+      "season": null
+    },
     {
       "videoId": "PNSzmJ9l-Gg",
       "title": "An organisation's culture decides how hard it resists AI.",
@@ -131,26 +151,6 @@
       "title": "AI is billed in tokens, and the meter runs every month.",
       "description": "Dimitris Perdikou, Digital Advisor at Version 1, sets out how tokens are counted on input, processing and output, and paid for across the organisation. In the full episode he explains the controls that keep that bill in ",
       "publishedAt": "2026-11-12",
-      "guestName": "",
-      "guestRole": "",
-      "duration": "",
-      "season": null
-    },
-    {
-      "videoId": "cTCrytkI5PU",
-      "title": "Beyond agentic AI is the internet of networked agents",
-      "description": "Safe AI models will not make AI safe, argues Ramesh Raskar of @MITMediaLab on The AI Adoption Podcast. AI agents, edge AI and the internet of AI agents change where control and value sit.",
-      "publishedAt": "2026-11-12",
-      "guestName": "",
-      "guestRole": "",
-      "duration": "",
-      "season": null
-    },
-    {
-      "videoId": "DtH8qzzx1oM",
-      "title": "AI literacy and AI fluency are not the same thing.",
-      "description": "Leah-Sunshine Garrett of Dawn Intelligence uses a French menu to explain the difference. On The AI Adoption Podcast she argues that literacy is not fluency with language models, and that education has to close the gap.",
-      "publishedAt": "2026-11-11",
       "guestName": "",
       "guestRole": "",
       "duration": "",
