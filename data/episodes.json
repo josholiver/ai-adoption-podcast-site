@@ -4,8 +4,18 @@
     "handle": "@aiadoption-conversations",
     "channelId": "UCvhxwtr4EYjAI5Oct2zy4Kg"
   },
-  "updatedAt": "2026-12-15T00:53:57.181Z",
+  "updatedAt": "2026-12-16T01:59:52.882Z",
   "episodes": [
+    {
+      "videoId": "PNSzmJ9l-Gg",
+      "title": "An organisation's culture decides how hard it resists AI.",
+      "description": "Maryrose Lyons of The AI Institute explains that innovative early adopters took to AI naturally, while the leaders who follow are less open and still face big decisions on how and when to implement it. Her answer is for ",
+      "publishedAt": "2026-12-15",
+      "guestName": "",
+      "guestRole": "",
+      "duration": "",
+      "season": null
+    },
     {
       "videoId": "aDf8aLqHi1w",
       "title": "AI is finding cracks in encryption before quantum | Andrew Lord, BT",
@@ -140,16 +150,6 @@
       "videoId": "DtH8qzzx1oM",
       "title": "AI literacy and AI fluency are not the same thing.",
       "description": "Leah-Sunshine Garrett of Dawn Intelligence uses a French menu to explain the difference. On The AI Adoption Podcast she argues that literacy is not fluency with language models, and that education has to close the gap.",
-      "publishedAt": "2026-11-11",
-      "guestName": "",
-      "guestRole": "",
-      "duration": "",
-      "season": null
-    },
-    {
-      "videoId": "LMNDTNegvKw",
-      "title": "AI automation saves time; the harder question is where it goes.",
-      "description": "Leah-Sunshine Garrett of Dawn Intelligence asks two questions before any automation: should we, and where do the savings go? On The AI Adoption Podcast she asks whether it goes back into the community, back to ourselves,",
       "publishedAt": "2026-11-11",
       "guestName": "",
       "guestRole": "",
