@@ -4,8 +4,18 @@
     "handle": "@aiadoption-conversations",
     "channelId": "UCvhxwtr4EYjAI5Oct2zy4Kg"
   },
-  "updatedAt": "2026-12-16T16:49:38.951Z",
+  "updatedAt": "2026-12-17T12:35:04.154Z",
   "episodes": [
+    {
+      "videoId": "ol8mID1UTcI",
+      "title": "An AI That Fails at Chess May Take Your Job | Erik Allebest, Chess.com",
+      "description": "Chess.com blew through its 2026 AI budget, probably by March.",
+      "publishedAt": "2026-12-17",
+      "guestName": "",
+      "guestRole": "",
+      "duration": "",
+      "season": null
+    },
     {
       "videoId": "B4YAYaEXAv0",
       "title": "Four types of people meet AI in any team.",
@@ -141,16 +151,6 @@
       "title": "Few people know what an AI token costs.",
       "description": "Dimitris Perdikou, Digital Advisor at Version 1, compares tokens to monopoly money and argues they need managing with guardrails and usage monitoring. In the full episode he argues that token bills can be estimated but n",
       "publishedAt": "2026-11-13",
-      "guestName": "",
-      "guestRole": "",
-      "duration": "",
-      "season": null
-    },
-    {
-      "videoId": "fq5SoIv3RHM",
-      "title": "AI is billed in tokens, and the meter runs every month.",
-      "description": "Dimitris Perdikou, Digital Advisor at Version 1, sets out how tokens are counted on input, processing and output, and paid for across the organisation. In the full episode he explains the controls that keep that bill in ",
-      "publishedAt": "2026-11-12",
       "guestName": "",
       "guestRole": "",
       "duration": "",
